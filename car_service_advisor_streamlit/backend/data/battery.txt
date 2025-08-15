@@ -1,0 +1,4 @@
+A weak battery may cause slow cranking, dim lights at idle, or random warning messages.
+Check age: most batteries last 3–5 years depending on climate and usage.
+Test with a multimeter (12.6V fully charged) and load test if available. Inspect terminals for corrosion and ensure tight connections.
+If repeatedly discharged, test alternator output (around 13.8–14.4V while running).
